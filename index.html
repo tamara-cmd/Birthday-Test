@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 19th Birthday! 🎀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCREEN 1: ENVELOPE -->
+  <section class="section" id="envelope">
+    <div class="fade-in">
+      <h2 style="font-size: 2rem; margin-bottom: 40px;">You've got a card 💌</h2>
+    </div>
+
+    <div class="envelope-wrapper">
+      <div class="envelope" id="envelopeEl">
+        <div class="envelope-flap">❤️</div>
+        <div class="envelope-body"></div>
+        
+        <div class="birthday-card-large" id="birthdayCard">
+          <h1 class="card-title">Happy 19th Birthday!</h1>
+          <p class="card-message-text">
+            Happy birthday baby girl 💗<br><br>
+            Last year we celebrated together, but I think you're happy you'll celebrate at school this year.<br><br>
+            I really went all out with this so I hope you enjoy it. <br><br>
+            Love, Covee 💕
+          </p>
+          <button class="option-button" onclick="scrollToSection('photo-gallery')">→ Open your surprise 🎁</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="helper-text" id="envelopeHint">✨ Click the envelope to open ✨</p>
+  </section>
+
+  <!-- SCREEN 2: PHOTO GALLERY -->
+  <section class="section" id="photo-gallery">
+    <div class="fade-in text-center">
+      <h2>You From My Eyes 👀</h2>
+      <p class="subtitle">"The world looks softer when you're in it"</p>
+    </div>
+
+    <div class="photo-grid" id="photoGrid">
+      <div class="photo-frame">
+        <img src="princess 1.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess3.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess4.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess5.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess6.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess7.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess8.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess9.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+      <div class="photo-frame">
+        <img src="princess10.jpg" alt="Beautiful memory" class="gallery-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: WISHES -->
+  <section class="section" id="wishes">
+    <div class="fade-in text-center">
+      <h2>Wishes From Friends 💌</h2>
+      <p class="subtitle">"from the people who love you"</p>
+    </div>
+
+    <div class="wishes-container" id="wishesContainer">
+      <div class="wish-card">
+        <p>"My dearest princess💞, on your special day, I just want you to know how deeply you're loved🫶. You've been a true friend in ways that words can't express🥺. I love you forever 💕 Today and always, you deserve the world💫"</p>
+        <p class="from">— Joy 💖</p>
+      </div>
+
+      <div class="wish-card from-right">
+        <p>"Happy birthday to an amazing friend♥, I'm so grateful for your unwavering support when I needed it most✨. Your kindness and readiness inspire me to be a better person😌. Wishing you a year filled with love, laughter, and all your dreams come true😚❤"</p>
+        <p class="from">— Hester 💕</p>
+      </div>
+
+      <div class="wish-card">
+        <p>"Happy birthday my beautiful princess 💗 My first wife, my girl, our chef 🤏🏾. I pray the Lord continues to bless you and give you wisdom in all that you do. I love you so much my love ✨❤"</p>
+        <p class="from">— Angel ✨</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN 4: CAKE -->
+  <section class="section" id="cake">
+    <div class="fade-in text-center">
+      <h2>Make a Wish 🎂</h2>
+      <p class="subtitle" id="cakeText">Time to blow your candles 🎂 — click on the flames!</p>
+    </div>
+
+    <div class="cake-container" id="cakeContainer">
+      <!-- Top Layer (smallest) with candles -->
+      <div class="cake-layer cake-layer-top">
+        <div class="candle-number">
+          <div class="number-digit one">
+            <span class="digit-text">1</span>
+            <div class="flame flame-1" onclick="blowCandle(1)"></div>
+          </div>
+          <div class="number-digit nine">
+            <span class="digit-text">9</span>
+            <div class="flame flame-2" onclick="blowCandle(2)"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Middle Layer -->
+      <div class="cake-layer cake-layer-middle">
+        <div class="layer-decoration">
+          <span>✨</span>
+          <span>✨</span>
+          <span>✨</span>
+        </div>
+      </div>
+
+      <!-- Bottom Layer (largest) -->
+      <div class="cake-layer cake-layer-bottom">
+        <div class="layer-decoration">
+          <span>🌸</span>
+          <span>🌸</span>
+          <span>🌸</span>
+          <span>🌸</span>
+        </div>
+      </div>
+
+      <div id="smokeContainer"></div>
+    </div>
+
+    <button class="option-button" id="cakeButton" onclick="scrollToSection('treat-yourself')" style="display: none; margin-top: 40px;">
+      Continue your journey →
+    </button>
+  </section>
+
+  <!-- SCREEN 5: TREAT YOURSELF -->
+  <section class="section" id="treat-yourself">
+    <div class="fade-in text-center">
+      <h2>From My Card to You 💖</h2>
+      <p class="subtitle">Treat Yourself — from my heart (and card) 💳</p>
+    </div>
+
+    <div class="credit-card" id="creditCard">
+      <div class="card-content">
+        <div class="card-header">
+          <div style="font-size: 2rem;">💳</div>
+          <div class="card-header-right">
+            <div class="label">Birthday Card</div>
+            <div class="value">Unlimited Love</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card-number">**** **** **** LOVE</div>
+          <div class="card-validity">Valid Forever</div>
+        </div>
+
+        <div class="card-footer">
+          <div class="cardholder-info">
+            <div class="label">Cardholder</div>
+            <div class="name">BIRTHDAY QUEEN</div>
+          </div>
+          <div class="card-gem">💎</div>
+        </div>
+      </div>
+
+      <div class="card-message" id="cardMessage" style="display: none;">
+        <div class="card-message-check">✅</div>
+        <div class="card-message-text" id="messageText"></div>
+      </div>
+    </div>
+
+    <div class="card-options">
+      <button class="option-button" onclick="selectOption('snacks', 'You deserve all the treats! 🍰')">
+        🍫 Buy yourself snacks
+      </button>
+      <button class="option-button" onclick="selectOption('money', 'No overdraft of love here 💕')">
+        💸 Send yourself love
+      </button>
+      <button class="option-button" onclick="selectOption('outing', 'Transaction of happiness complete ✅')">
+        ☕ Take yourself out
+      </button>
+    </div>
+
+    <button class="option-button" style="background: linear-gradient(135deg, var(--gold), #f0d588); border-color: var(--gold); color: var(--white); margin-top: 40px;" onclick="scrollToSection('outro')">
+      Continue to finale →
+    </button>
+  </section>
+
+  <!-- SCREEN 6: OUTRO -->
+  <section class="section" id="outro">
+    <div class="outro-content">
+      <h2 class="cursive-font">🌙 See You Next Year 💫</h2>
+
+      <div class="outro-message">
+        <p>Thank you for opening your 19th birthday card.</p>
+        <p>You've completed your journey for this year 🎀</p>
+        <p class="highlight">Come back next year — same day, new surprise 💌</p>
+      </div>
+
+      <div class="outro-card">
+        <p>"Every year with you is a gift. Here's to making 19 the most magical one yet! ✨"</p>
+      </div>
+
+      <div class="outro-footer">
+        <p>Made with 💖 just for you</p>
+        <div class="sparkles">
+          <span>✨</span>
+          <span>💫</span>
+          <span>⭐</span>
+          <span>✨</span>
+          <span>💫</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
